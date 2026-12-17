@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" role="img" aria-label="Poetry verse graph">
+<rect width="880" height="500" fill="#04150f"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e6fff4">ARA 1338 — Verse graph (shared themes &amp; images)</text>
+<line x1="440.0" y1="75.0" x2="563.7" y2="126.3" stroke="#34d399" stroke-width="4" opacity="0.55"/>
+<line x1="563.7" y1="126.3" x2="440.0" y2="425.0" stroke="#34d399" stroke-width="4" opacity="0.55"/>
+<line x1="615.0" y1="250.0" x2="440.0" y2="425.0" stroke="#34d399" stroke-width="4" opacity="0.55"/>
+<line x1="615.0" y1="250.0" x2="265.0" y2="250.0" stroke="#34d399" stroke-width="4" opacity="0.55"/>
+<line x1="563.7" y1="373.7" x2="316.3" y2="126.3" stroke="#34d399" stroke-width="4" opacity="0.55"/>
+<line x1="440.0" y1="75.0" x2="563.7" y2="373.7" stroke="#34d399" stroke-width="3" opacity="0.55"/>
+<line x1="265.0" y1="250.0" x2="316.3" y2="126.3" stroke="#34d399" stroke-width="3" opacity="0.55"/>
+<line x1="440.0" y1="75.0" x2="316.3" y2="373.7" stroke="#34d399" stroke-width="2" opacity="0.55"/>
+<line x1="316.3" y1="373.7" x2="316.3" y2="126.3" stroke="#34d399" stroke-width="2" opacity="0.55"/>
+<circle cx="440.0" cy="75.0" r="18" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="466.0" y="79.0" text-anchor="start" font-family="monospace" font-size="14" fill="#d1fae5">Ash and Stars</text>
+<circle cx="563.7" cy="126.3" r="18" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="589.7" y="130.3" text-anchor="start" font-family="monospace" font-size="14" fill="#d1fae5">City of Embers</text>
+<circle cx="615.0" cy="250.0" r="18" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="641.0" y="254.0" text-anchor="start" font-family="monospace" font-size="14" fill="#d1fae5">Garden after Rain</text>
+<circle cx="563.7" cy="373.7" r="17" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="588.7" y="377.7" text-anchor="start" font-family="monospace" font-size="14" fill="#d1fae5">Moon over the Harbor</text>
+<circle cx="440.0" cy="425.0" r="18" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="466.0" y="429.0" text-anchor="start" font-family="monospace" font-size="14" fill="#d1fae5">Rain on Zinc</text>
+<circle cx="316.3" cy="373.7" r="14" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="294.3" y="377.7" text-anchor="end" font-family="monospace" font-size="14" fill="#d1fae5">Silent River</text>
+<circle cx="265.0" cy="250.0" r="17" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="240.0" y="254.0" text-anchor="end" font-family="monospace" font-size="14" fill="#d1fae5">The Memory Garden</text>
+<circle cx="316.3" cy="126.3" r="18" fill="#6ee7b7" stroke="#ffffff" stroke-width="2"/>
+<text x="290.3" y="130.3" text-anchor="end" font-family="monospace" font-size="14" fill="#d1fae5">Tide of Paper</text>
+<text x="40" y="472" font-family="monospace" font-size="15" fill="#a7f3d0">8 poems · 9 links · bridge poem: Ash and Stars</text>
+</svg>
